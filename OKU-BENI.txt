@@ -1,0 +1,6 @@
+CORLEONE FIGHT - siteyi açma
+1) Bu klasördeki dosyaların hepsini GitHub'da yeni bir depoya (Private) yükle. Klasörü değil, içindeki dosyaları seç.
+2) render.com'da New > Web Service de, bu depoyu seç.
+   Region: Frankfurt | Build Command: npm install | Start Command: npm start | Instance Type: Free
+3) Deploy bitince sana verilen https://...onrender.com adresi oyunun linkidir.
+Gizli kodları bu depoya ya da gruba yazma.
